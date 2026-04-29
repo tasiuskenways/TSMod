@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "tsmod",
+  "version": "${version}",
+  "name": "TSMod",
+  "description": "A modular Fabric RPG system with class, race, resources, HUD, and networking.",
+  "authors": ["Tasius Kenways"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "my.id.tasius.tsmod.client.TsmodDataGenerator"
+    ],
+    "client": [
+      "my.id.tasius.tsmod.client.TsmodClient"
+    ],
+    "main": [
+      "my.id.tasius.tsmod.Tsmod"
+    ]
+  },
+  "mixins": [
+    "tsmod.mixins.json",
+    {
+      "config": "tsmod.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-language-kotlin": ">=${kotlin_loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

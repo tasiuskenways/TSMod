@@ -1,0 +1,14 @@
+[
+  {
+    "id": "archer",
+    "displayName": "Archer",
+    "resourceType": "MANA",
+    "stats": {
+      "speed": 0.1
+    },
+    "icon": "tsmod:textures/gui/classes/default.png",
+    "assetKey": "class.archer.icon",
+    "maxResource": 100.0,
+    "regenerationPerTick": 0.2
+  }
+]

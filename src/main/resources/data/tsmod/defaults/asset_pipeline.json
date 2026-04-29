@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "offlineMode": false,
+  "manifestUrl": "https://cdn.example.com/mod/manifest.json",
+  "allowedHosts": [
+    "cdn.example.com"
+  ],
+  "maxFileBytes": 2097152,
+  "requestTimeoutMillis": 5000,
+  "manifestTtlSeconds": 300,
+  "diskTtlSeconds": 2592000,
+  "memoryEntries": 128
+}

@@ -1,0 +1,12 @@
+{
+  "hud": {
+    "x": 10,
+    "y": 10
+  },
+  "textures": {
+    "health": "",
+    "hunger": "",
+    "resource": ""
+  },
+  "dragKeyTranslationKey": "key.tsmod.drag_hud"
+}

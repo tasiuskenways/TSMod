@@ -1,0 +1,9 @@
+[
+  {
+    "id": "elf",
+    "displayName": "Elf",
+    "stats": {
+      "agility": 0.2
+    }
+  }
+]
